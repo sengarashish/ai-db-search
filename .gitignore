@@ -1,0 +1,7 @@
+node_modules/
+nutrition.db
+nutrition.db-journal
+nutrition.db-shm
+nutrition.db-wal
+*.log
+.DS_Store
